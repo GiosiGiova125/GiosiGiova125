@@ -1,3 +1,4 @@
 [![Typing SVG](https://demolab.com)](https://git.io/typing-svg)
-## Hi there, i'm Giosuè 👋
-💻 I'm studying for the 1st year CS and i will soon learn how to code!
+
+💻 I'm studying for my 1st year in CS and I will soon learn how to code! 🎄
+
