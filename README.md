@@ -6,7 +6,7 @@
 
 ---
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/62fb8eb7-d2fa-41e6-a17e-8c4376ff216f" />
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=GiosiGiova125&theme=dark&border_radius=4.4&card_width=700&background=0D1117)](https://git.io/streak-stats)
 
 ---
 
